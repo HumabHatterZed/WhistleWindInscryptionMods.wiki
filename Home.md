@@ -1,3 +1,1 @@
-# WhistleWind's Lobotomy Corp
-
-### Face the fear. Make the future.
+# Face the Fear. Make the future.
