@@ -1,4 +1,4 @@
-### Face the Fear. Make the Future.
+**Face the Fear. Make the Future.**
 
 Inspired by KingSlime's mod, this is my own take on adding Lobotomy Corp's abnormalities into Inscryption.  The cards in this mod are designed to be as faithful to their original counterparts as possible within the framework of Inscryption's gameplay, while still being "balanced".
 
