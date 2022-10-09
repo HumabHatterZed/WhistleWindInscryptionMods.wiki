@@ -1,11 +1,11 @@
-**Face the Fear. Make the Future.**
+# **Face the Fear. Make the Future.**
 
-Inspired by KingSlime's mod, this is my own take on adding Lobotomy Corp's abnormalities into Inscryption.  The cards in this mod are designed to be as faithful to their original counterparts as possible within the framework of Inscryption's gameplay, while still being "balanced".
+WhistleWind's Lobotomy Corp Mod is a mod for Inscryption that adds cards and abilities based off of the abnormalities from the indie game Lobotomy Corporation. Inspired by KingSlime's mod of the same topic, this mod aims to accurately recreate the mechanics of the abnormalities within the framework of Inscryption's gameplay while remaining "balanced".
 
 Features:
-* **```84```** obtainable cards
+* **```91```** obtainable cards
 * **```41```** obtainable abilities
-* **```6```** starter decks for Kaycee's Mod
-* **```3```** challenges and **```1```** cheat
+* **```8```** starter decks for Kaycee's Mod
+* **```7```** challenges and **```1```** cheat
 * **```1```** custom node
 * Plus a few combat events!
