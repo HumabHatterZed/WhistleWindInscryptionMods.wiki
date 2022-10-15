@@ -18,16 +18,9 @@ Current Features:
 * API_dev-API v2.4.1
 * Infiniscryption-Spell_Card_Toolkit-2.0.0
 
-## ‼️ IMPORTANT NOTICES ‼️
-The mod's configuration file has been renamed to **```wstl.inscryption.lobotomycorp.cfg```**.
+## ‼️ IMPORTANT NOTICE ‼️
 
-Any changes made in the old config file will **NOT** carry over and must be changed in the new config file after loading the game at least once.
-
-The old config can be safely deleted at your convenience.
-
-<br>
-
-**THIS MOD NOW REQUIRES INFINISCRYPTION'S SPELL CARD TOOLKIT IN ORDER TO FUNCTION!!**
+**THIS MOD NOW REQUIRES `INFINISCRYPTION'S SPELL CARD TOOLKIT` IN ORDER TO FUNCTION!!**
 
 Please make sure you have Spell Card Toolkit installed before playing!
 
