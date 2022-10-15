@@ -1,5 +1,3 @@
-## FULL CHANGELOG
-
 ### v2.0.0 - The One, Perfect Book (?/?/202?)
 * 🧱 General
   * Added Spell Card Toolkit mod as a dependency
