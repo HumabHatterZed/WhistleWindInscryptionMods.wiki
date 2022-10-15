@@ -1,15 +1,17 @@
 # **Face the Fear. Make the Future.**
 
+# WIP
+
 WhistleWind's Lobotomy Corp Mod is a mod for Inscryption that adds cards and abilities based off of the abnormalities from the indie game Lobotomy Corporation. Inspired by KingSlime's mod of the same topic, this mod aims to accurately recreate the mechanics of the abnormalities within the framework of Inscryption's gameplay while remaining "balanced".
 
-Features:
-* **```91```** obtainable cards
-* **```51```** obtainable abilities
-* **```6```** starter decks for Kaycee's Mod
-* **```7```** challenges and **```1```** cheat
-* **```1```** custom node
-* **```4```** custom bosses
-* Plus a few combat events!
+Current Features:
+* 91 obtainable cards
+* 51 obtainable abilities
+* 6 starter decks for Kaycee's Mod
+* 8 challenges/cheats
+* 1 custom choice node
+* 4 custom bosses
+* And a few combat events!
 
 ## ⚙️ Dependencies
 * BepInEx-BepInExPack_Inscryption v5.4.1902
