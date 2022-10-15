@@ -36,15 +36,11 @@ Instead of listing these special abilities and their effect, I've elected to tel
  
 ## ✨ Abilities
 
-<details>
-<summary>View abilities</summary>
-
-<br>
+Arguably the core mechanic of Inscryption, abilities are the main 'meat' of Inscryption, providing different effects in-battle that alter how the card behaves.
 
 **NOTES**
 * **Totem** indicates the ability can be found on totem bases and on cards from den trials.
 * **Stacks** means the ability can stack with itself, activating once for every instance of the ability.
-<br>
 
 |NAME|DESCRIPTION|TOTEM|
 |:-|:-|:-:|:-:|
