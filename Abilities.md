@@ -34,7 +34,7 @@ Instead of listing these special abilities and their effect, I've elected to tel
 |Magical Girl C|Reacts to adjacent cards.|
  </details>
  
-## ✨ Abilities
+# ✨ Abilities
 
 Arguably the core mechanic of Inscryption, abilities are the main 'meat' of Inscryption, providing different effects in-battle that alter how the card behaves.
 
