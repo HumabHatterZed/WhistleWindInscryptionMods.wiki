@@ -1,12 +1,19 @@
-# 📜 Obtainable Cards
+Over the course of development, the mod's scope has gradually expanded in order to provide the most satisfying experience to players. What started as an initial project to add Lobotomy Corporation's 85 abnormalities as cards has since expanded to include over **170** added cards!
+
+Granted, only 91 of these cards are obtainable in-game by the player, but the other 80+ constitute the various evolutions, minions, death cards, and event-exclusive cards that you will encounter whilst playing through the mod!
+
+This page will attempt to list _every_ card this mod adds, sorted by category of play (obtainable, unobtainable, event-exclusive, death card).
 
 **KEY**
 * **Singleton** - Can only have one copy in your deck at a time.
 * **Toxic** - Kills survivors when eaten at the Campfire.
 * **Spell** - Can be played on top of other cards, dies upon play.
+* **Special** - Can only be obtained through a unique method.
 * **X** - Variable, typically based on another card or status effect.
 * **M** - Mirror, gains Power equal to the opposing card's Power.
 * **T** - Passing Time, gains Power equal to the number of turns that have passed
+
+# 📜 Obtainable
 
 |NAME|STATS|COST|SIGILS|TRAITS|TRIBES|
 |:-|:-:|:-:|:-:|:-:|:-:|
@@ -54,7 +61,7 @@
 |Fragment of the Universe|1/3|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Piercing|||
 |Crumbling Armour|0/3|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/o1qsSmA.png">|Courageous|||
 |Judgement Bird|1/1|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Marksman|Singleton|Avian|
-|Apocalypse Bird|3/12|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/1c6PTpq.png">|Omni Strike, Bifurcated Strike|Rare, Singleton|Avian|
+|Apocalypse Bird|3/12|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/1c6PTpq.png">|Omni Strike, Bifurcated Strike|Special, Singleton|Avian|
 |Magical Girl D|0/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Fledgling|Singleton||
 |⤷ The King of Greed|2/5|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Hefty|Singleton||
 |The Little Prince|1/4|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Spores|||
@@ -131,3 +138,41 @@
 |⤷ Pumpkin|0/1|||Terrain||
 |  ⤷ Jack|1/3|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">||Terrain||
 |Silent Girl|2/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Trifurcated Strike|Rare||
+
+# 🚫 Unobtainable Cards
+
+|NAME|STATS|SIGILS|TRAITS|
+|:-|:-:|:-:|:-:|
+|Guardian Apostle|4/6|Apostle|Uncuttable, Terrain|
+|⤷ Guardian Apostle|0/2|Fledgling(2)|Terrain|
+|Moleman Apostle|1/8|Apostle, Mighty Leap, Burrower|Uncuttable, Terrain|
+|⤷ Moleman Apostle|0/2|Fledgling(2)|Terrain|
+|Rudolta of the Sleigh|2/3|Sprinter|Mule|
+|Skeleton Shrimp|2/1|Brittle, Frozen Away||
+|Crumped Can of WellCheers|0/1||Terrain|
+
+# 🌟 Event-Exclusive
+
+|NAME|STATS|SIGILS|TRAITS|
+|:-|:-:|:-:|:-:|
+|Heretic|0/7|Confession and Pentinence|Uncuttable, Terrain|
+|One Sin and Hundreds of Good Deeds|0/777|Confession and Pentinence|Uncuttable, Terrain|
+|WhiteNight|0/666|True Saviour, Idol|Uncuttable, Terrain|
+
+# 💀 Death Cards
+|NAME|STATS|COST|SIGILS|
+|:-|:-:|:-:|:-:|
+|Mirabelle|3/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Guardian|
+|Poussey|2/1|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/iJN52Ow.png">|Sprinter, Airborne|
+|Stemcell-642|1/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Bifurcated Strike|
+|Noah|1/3|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/iJN52Ow.png">|Bloodfiend|
+|Yumi|3/1|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/r1Q62Ck.png">|Stinky|
+|Summer|1/1|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Marksman|
+|Currince|2/4|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Hefty|
+|Igoree|1/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">|Bees on Hit|
+|Genie|3/5|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/nR7Ce9J.png">|Assimilator|
+|Mao|4/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/nR7Ce9J.png">|Sprinter|
+|Evangeline|1/1|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/czecyiH.png">|Fledgling|
+|Katya|0/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Leader, Protector|
+|Ttungsil|1/1|<img align="center" src="https://i.imgur.com/GeMgIce.png"><img align="center" src="https://i.imgur.com/czecyiH.png">|Bitter Enemies|
+|Mabel|2/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Bifurcated Strike|
