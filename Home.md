@@ -5,7 +5,7 @@ WhistleWind's Lobotomy Corp Mod is a mod for Inscryption that adds cards and abi
 Features:
 * **```91```** obtainable cards
 * **```51```** obtainable abilities
-* **```7```** starter decks for Kaycee's Mod
+* **```6```** starter decks for Kaycee's Mod
 * **```7```** challenges and **```1```** cheat
 * **```1```** custom node
 * **```4```** custom bosses
