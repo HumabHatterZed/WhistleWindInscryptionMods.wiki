@@ -77,7 +77,7 @@
     * Empower Target
     * Passing Time - stat icon
 
-# v1.2.2 - The 'Who Let Me Code' patch (10/6/2022)
+# 😔 v1.2.2 - The 'Who Let Me Code' patch (10/6/2022)
 * 🩹 Bug fixes
   * Fixed the following cards not being obtainable as card choices
     * Judgement Bird
