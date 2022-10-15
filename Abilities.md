@@ -1,4 +1,4 @@
-# Stat Icons
+# 🃏 Stat Icons
 
 Stat icons are passive abilities affecting a card's Power and/or Health, indicated by an icon replacing the affected stat (hence the name). Like special abilities, these are non-transferable.
 
