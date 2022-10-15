@@ -139,7 +139,7 @@ This page will attempt to list _every_ card this mod adds, sorted by category of
 |  ⤷ Jack|1/3|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/UENa3ep.png">||Terrain||
 |Silent Girl|2/2|<img align="center" src="https://i.imgur.com/H6vESv7.png"><img align="center" src="https://i.imgur.com/vIrzRRC.png">|Trifurcated Strike|Rare||
 
-# 🚫 Unobtainable Cards
+# 🚫 Unobtainable
 
 |NAME|STATS|SIGILS|TRAITS|
 |:-|:-:|:-:|:-:|
