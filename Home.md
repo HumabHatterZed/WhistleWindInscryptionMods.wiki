@@ -43,15 +43,6 @@ Thank you to Rengar, yam the nokia, and everyone on the modding Discord that's r
 
 Special thanks to Orochi Umbra for being my play tester and providing feedback during testing. I appreciate it!
 
-## ⚖️ Changelog
-For a list of previous updates and a full description of the current update, refer to the FULL_CHANGELOG included in the mod package.
-
-<details>
-<summary>Latest Update - v2.0.0</summary>
-
-COPY OVER FROM FULL_CHANGELOG
-</details>
-
 ## 🛠️ Configuration Options
 
 |NAME|DEFAULT|DESCRIPTION|
