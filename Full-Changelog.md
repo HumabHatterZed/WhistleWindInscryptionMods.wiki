@@ -87,7 +87,7 @@
     * Yin
     * You're Bald...
 
-# v1.2.1 - Minor patch (9/26/2022)
+# 💊 v1.2.1 - Minor patch (9/26/2022)
 * 🧱 General
   * Fixed inaccurate information in the ReadMe
   * CENSORED's ability now has opponent compatibility
@@ -96,7 +96,7 @@
 * 🔧 Tweaks
   * Improved rulebook entry descriptions for special abilities
 
-# v1.2.0 - Close Encounters of the Abnormal Kind (9/18/2022)
+# 🐊 v1.2.0 - Close Encounters of the Abnormal Kind (9/18/2022)
 * 🧱 General
   * Adjusted the descriptions for some configurations to reflect new changes/be clearer.
   * Fixed inaccurate information in the ReadMe
@@ -155,7 +155,7 @@
   * Added 10 death cards
   * Added opponent-only cards: Guardian Apostle, Moleman Apostle, Rudolta (mule version), Skeleton Shrimp, Crumpled Can
 
-# v1.1.1 - Broken Shovel patch (8/26/2022)
+# 🪴 v1.1.1 - Broken Shovel patch (8/26/2022)
 * 🧱 General
   * Fixed ReadMe's description of Sapling showing the wrong Power
   * Fixed ReadMe's description of Giant Tree being incorrectly formatted
@@ -174,7 +174,7 @@
   * Buffed Void Dream's Power from 0 --> 1
   * Increased Spider Brood's cost from FREE --> 1 Blood
 
-# v1.1.0 - First Major Update(tm) (8/22/2022)
+# 🌟 v1.1.0 - First Major Update™ (8/22/2022)
 * 🧱 General
   * Changed file name for config file (see above for more information on this)
   * Rearranged the order of the configs in the config file
@@ -282,7 +282,7 @@
   * Added special ability Giant Tree Sap
   * Added special ability Big Bird
 
-# v1.0.7 - Martyr bug fix (7/22/2022)
+# ✝️ v1.0.7 - Martyr bug fix (7/22/2022)
 * 🩹 Bug fixes
   * Fixed Martyr ability softlocking when there aren't any other valid cards
   * Melting Love can now be found as a rare card
@@ -293,7 +293,7 @@
 * ⚖️ Balancing
   * Reduced One Sin's cost from 4 Bones --> 2 Bones
 
-# v1.0.5 & v1.0.6 - Nothing Angels patch (7/3/2022)
+# 👼 v1.0.5 & v1.0.6 - Nothing Angels patch (7/3/2022)
 * 🩹 Bug fixes
   * Fixed Apostles not entering Downed state when killed
   * Fixed Nothing There not being properly added to the deck
@@ -305,7 +305,7 @@
 * ⚖️ Balancing
   * Select cards can no longer be used at the Campfire or Mycologists
 
-# v1.0.3 & v1.0.4 - Mountains of Coloured Text patch (6/29/2022)
+# ⛰️ v1.0.3 & v1.0.4 - Mountains of Coloured Text patch (6/29/2022)
 * 🩹 Bug fixes
   * Fixed Assimilator ability not doing proper checks on the base Card
   * Fixed Assimilator ability not properly checking for MoSB evolutions (v1.0.4)
@@ -314,7 +314,7 @@
   * Changed colour of text relating to WhiteNight event
   * Tweaked Assimilator ability OnDie trigger to be specific to MoSB
 
-# v1.0.2 - Prayer and Bees patch (6/28/2022)
+# 🐝 v1.0.2 - Prayer and Bees patch (6/28/2022)
 * 🩹 Bug fixes
   * Fixed Queen Nest ability softlocking when Queen Bee is dropped by the Mule
 * 🔧 Tweaks
@@ -323,7 +323,7 @@
   * Cards from the WhiteNight event no longer drop bones when killed
   * Hundreds of Good Deeds now dies if Confession is activated during a boss
 
-# v1.0.1 - Bones and Trains patch (6/27/2022)
+# 🚆 v1.0.1 - Bones and Trains patch (6/27/2022)
 * 🧱 General
   * Removed the fourth zero from the in-game version number to be consistent with the Thunderstore version number
 * 🩹 Bug Fixes
